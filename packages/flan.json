@@ -1,6 +1,6 @@
 {
   "name": "flan",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Lightweight package manager for Windows",
   "homepage": "https://github.com/muirbil/flan",
   "license": "MIT",
@@ -11,12 +11,12 @@
     "x64": {
       "url": "https://github.com/muirbil/flan/releases/download/v{version}/flan-x64.exe",
       "kind": "exe",
-      "sha256": "1988d3e97731259e2d4e4bbe1c654178690933b8191d2ca85950a901e1fa54c1"
+      "sha256": "83ed21e6ef290dab4b719c2d068461ab74caa8b1049a50986d395704c7920be9"
     },
     "x86": {
       "url": "https://github.com/muirbil/flan/releases/download/v{version}/flan-x86.exe",
       "kind": "exe",
-      "sha256": "68675cce31ceff52105054f07e0d9490bc5731ff7a39752a365ef022613d6336"
+      "sha256": "49b9e2ab7b08f893c8d34307b00c06d40251591e83df86330ca180e49ab8c0a2"
     }
   }
 }
