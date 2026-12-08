@@ -1,0 +1,34 @@
+{
+  "name": "throne",
+  "version": "1.4.6",
+  "description": "Cross-platform GUI proxy utility powered by sing-box",
+  "homepage": "https://github.com/throneproj/throne",
+  "license": "GPL-3.0-only",
+  "bin": [
+    "Throne.exe"
+  ],
+  "shortcuts": [
+    {
+      "name": "Throne",
+      "command": "Throne"
+    }
+  ],
+  "persist": [
+    "config"
+  ],
+  "exclude": [
+    "updater.exe"
+  ],
+  "arch": {
+    "x64": {
+      "url": "https://github.com/throneproj/throne/releases/download/{version}/Throne-{version}-windows64.zip",
+      "extract_dir": "Throne",
+      "sha256": "407ea506042a562e44e912df2f13b01a6948408a24927d9d6ac294db325676c2"
+    },
+    "x86": {
+      "url": "https://github.com/throneproj/throne/releases/download/{version}/Throne-{version}-windows32.zip",
+      "extract_dir": "Throne",
+      "sha256": "d611880265162ae09701db9a49714b822d447ee76fdbe54d4895b163b635bad7"
+    }
+  }
+}

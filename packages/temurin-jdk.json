@@ -1,0 +1,22 @@
+{
+  "name": "temurin-jdk",
+  "version": "25.0.5.1+2",
+  "description": "Eclipse Temurin JDK 25, the OpenJDK build by Adoptium",
+  "homepage": "https://adoptium.net",
+  "license": "GPL-2.0-only WITH Classpath-exception-2.0",
+  "bin": [
+    "bin\\java.exe",
+    "bin\\javaw.exe",
+    "bin\\javac.exe",
+    "bin\\jar.exe",
+    "bin\\jshell.exe",
+    "bin\\keytool.exe"
+  ],
+  "arch": {
+    "x64": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-{version}/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip",
+      "extract_dir": "jdk-{version}",
+      "sha256": "849d380ab0a64d9098e7d3a2de28beb73841c3b255c8284f019ccd8748c5eb5b"
+    }
+  }
+}
